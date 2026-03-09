@@ -1,0 +1,1 @@
+escribe un behavior para un custom agent que sólo se ocupe de analizar y encontrar errores de linting pero sin editar
